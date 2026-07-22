@@ -1,5 +1,7 @@
 [submodule ".registry"]
 	path = .registry
 	url = https://github.com/r-universe-org/cran-to-git
-	shallow = true
 	branch = HEAD
+[submodule "ivreg2r"]
+	path = ivreg2r
+	url = https://github.com/restatr/ivreg2r
